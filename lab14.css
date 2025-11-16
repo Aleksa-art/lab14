@@ -1,0 +1,36 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.page-header, .page-footer {
+    background: radial-gradient(circle, rgba(46,132,250,1) 0%, rgba(30,176,240,1) 50%, rgba(94,150,255,1) 100%);
+    color: #fff;
+    text-align: center;
+    padding: 18px;
+}
+
+.page-main {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.block {
+    flex: 1 1 100%;
+    padding: 18px;
+    box-sizing: border-box;
+}
+
+/* Tablet */
+@media (min-width: 760px) {
+    .block {
+        flex: 1 1 50%;
+    }
+}
+
+/* Desktop */
+@media (min-width: 1020px) {
+    .block {
+        flex: 1 1 33.3%;
+    }
+}
